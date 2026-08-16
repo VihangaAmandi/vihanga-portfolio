@@ -21,13 +21,13 @@ import {
 
 import portfolioStyles from "../../styles/Portfolio.module.scss";
 import styles from "./about.module.scss";
-
+const BASE_PATH = "/vihanga-portfolio";
 const nav = [
   { label: "Home", href: "/#home" },
   { label: "About", href: "/about" },
   { label: "Skills", href: "/skills" },
   { label: "Projects", href: "/projects" },
- 
+
   { label: "Contact", href: "/contact" },
 ];
 
@@ -35,25 +35,25 @@ export default function AboutPage() {
   const [dark, setDark] = useState(null);
   const [menuOpen, setMenuOpen] = useState(false);
 
-useEffect(() => {
-  const currentTheme =
-    document.documentElement.dataset.theme;
+  useEffect(() => {
+    const currentTheme =
+      document.documentElement.dataset.theme;
 
-  setDark(currentTheme === "dark");
-}, []);
+    setDark(currentTheme === "dark");
+  }, []);
 
-useEffect(() => {
-  if (dark === null) return;
+  useEffect(() => {
+    if (dark === null) return;
 
-  const theme = dark ? "dark" : "light";
+    const theme = dark ? "dark" : "light";
 
-  document.documentElement.dataset.theme = theme;
+    document.documentElement.dataset.theme = theme;
 
-  localStorage.setItem(
-    "vihanga-theme",
-    theme
-  );
-}, [dark]);
+    localStorage.setItem(
+      "vihanga-theme",
+      theme
+    );
+  }, [dark]);
 
   return (
     <main className={styles.page}>
@@ -74,9 +74,8 @@ useEffect(() => {
         </Link>
 
         <nav
-          className={`${portfolioStyles.nav} ${
-            menuOpen ? portfolioStyles.navOpen : ""
-          }`}
+          className={`${portfolioStyles.nav} ${menuOpen ? portfolioStyles.navOpen : ""
+            }`}
         >
           {nav.map((item) => (
             <Link
@@ -140,11 +139,13 @@ useEffect(() => {
             <div className={styles.photoWrapper}>
               <div className={styles.photoRing}>
                 <Image
-                  src="/vihanga-amandi.png"
+
+                  src="/vihanga-portfolio/vihanga-amandi.png"
                   alt="Vihanga Amandi"
-                  fill
-                  priority
-                  sizes="(max-width: 900px) 340px, 370px"
+                
+                fill
+                priority
+                sizes="(max-width: 900px) 340px, 370px"
                 />
               </div>
 
@@ -240,7 +241,7 @@ useEffect(() => {
 
             <a
               className={styles.resumeButton}
-              href="/Vihanga-Amandi-Resume.pdf"
+              href={`${BASE_PATH}/Vihanga-Amandi-Resume.pdf`}
               target="_blank"
               rel="noreferrer"
             >

@@ -26,7 +26,7 @@ import {
   X,
 } from "lucide-react";
 import styles from "../styles/Portfolio.module.scss";
-
+const BASE_PATH = "/vihanga-portfolio";
 const nav = [
   { label: "Home", href: "/#home" },
   { label: "About", href: "/about" },
@@ -43,7 +43,7 @@ const projects = [
     title: "AI Driven Microfinance Loan Risk Prediction",
     text: "Developed a dashboard using Spring Boot and MongoDB, implemented CRUD operations, and integrated REST APIs for real time data visualization.",
     stack: ["Spring Boot", "MongoDB", "REST API", "AI/ML"],
-    image: "/projects/microfinance.png",
+    image: `${BASE_PATH}/projects/microfinance.png`,
   },
 
   {
@@ -52,7 +52,7 @@ const projects = [
     title: "School Management System",
     text: "Full Stack School Management System — a web based university project designed to manage student enrollments, attendance tracking, and grading through a centralized administrative dashboard.",
     stack: ["Full Stack", "Web Application", "Role-Based Auth"],
-    image: "/projects/school-management.png",
+    image: `${BASE_PATH}/projects/school-management.png`,
   },
 
   {
@@ -61,7 +61,7 @@ const projects = [
     title: "Fitness Tracker",
     text: "Full stack fitness tracking app featuring workout, nutrition, goal, and progress tracking with gamified XP, levels and interactive dashboards.",
     stack: ["MERN", "React Native", "MongoDB", "Postman"],
-    image: "/projects/fitness-tracker.png",
+    image: `${BASE_PATH}/projects/fitness-tracker.png`,
   },
 
   {
@@ -70,7 +70,7 @@ const projects = [
     title: "Customer Shopping Behavior Analysis",
     text: "Analyzed customer shopping behavior using Python, SQL and PostgreSQL to identify purchasing patterns and customer segments.",
     stack: ["Python", "SQL", "PostgreSQL", "Power BI"],
-    image: "/projects/shopping-analysis.png",
+    image: `${BASE_PATH}/projects/shopping-analysis.png`,
   },
 ];
 
@@ -222,7 +222,7 @@ export default function Portfolio() {
               </a>
               <a
                 className={styles.secondaryButton}
-                href="/Vihanga-Amandi-Resume.pdf"
+                  href={`${BASE_PATH}/Vihanga-Amandi-Resume.pdf`}
                 target="_blank"
               >
                 Resume <Download size={17} />
@@ -261,12 +261,14 @@ export default function Portfolio() {
           >
             <div className={styles.imageFrame}>
               <Image
-                src="/vihanga-amandi.png"
+
+                src="/vihanga-portfolio/vihanga-amandi.png"
                 alt="Vihanga Amandi"
-                fill
-                priority
-                unoptimized
-                className={styles.heroProfileImage}
+              
+              fill
+              priority
+              unoptimized
+              className={styles.heroProfileImage}
               />
 
               <div className={styles.imageOverlay} />
@@ -511,7 +513,7 @@ export default function Portfolio() {
             <article className={styles.certCard}>
               <div className={styles.certImage}>
                 <img
-                  src="/certificates/mongodb.png"
+                 src={`${BASE_PATH}/certificates/mongodb.png`} 
                   alt="MongoDB Python Developer Path Certificate"
                 />
               </div>
@@ -542,7 +544,7 @@ export default function Portfolio() {
             <article className={styles.certCard}>
               <div className={styles.certImage}>
                 <img
-                  src="/certificates/cisco-data-analytics.png"
+                  src={`${BASE_PATH}/certificates/cisco-data-analytics.png`}
                   alt="Cisco Data Analytics Essentials Certificate"
                 />
               </div>
@@ -574,7 +576,7 @@ export default function Portfolio() {
             <article className={styles.certCard}>
               <div className={styles.certImage}>
                 <img
-                  src="/certificates/python-beginners.png"
+                 src={`${BASE_PATH}/certificates/python-beginners.png`}
                   alt="Python for Beginners Certificate"
                 />
               </div>
@@ -605,7 +607,7 @@ export default function Portfolio() {
             <article className={styles.certCard}>
               <div className={styles.certImage}>
                 <img
-                  src="/certificates/aws-devops.png"
+                src={`${BASE_PATH}/certificates/aws-devops.png`}
                   alt="Getting Started with DevOps on AWS Certificate"
                 />
               </div>
