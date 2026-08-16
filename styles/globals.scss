@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --ocean: #4a9a8e;
+  --ocean-strong: #2f746b;
+  --ocean-soft: #d9eeea;
+  --bg: #f7faf9;
+  --surface: #ffffff;
+  --surface-2: #eef5f3;
+  --text: #10201d;
+  --muted: #60716d;
+  --line: rgba(16, 32, 29, 0.11);
+  --shadow: 0 24px 70px rgba(24, 64, 57, 0.10);
+}
+
+:root[data-theme='dark'] {
+  --bg: #0c1412;
+  --surface: #111c19;
+  --surface-2: #162521;
+  --text: #eef8f5;
+  --muted: #9cb0aa;
+  --line: rgba(221, 245, 239, 0.11);
+  --shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+  --ocean-soft: #173b35;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  transition: background .35s ease, color .35s ease;
+}
+a { color: inherit; text-decoration: none; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { font: inherit; }
+::selection { background: var(--ocean); color: white; }
