@@ -1,3 +1,4 @@
+
 # Vihanga Amandi Portfolio
 
 A responsive Next.js portfolio with an ocean-accent design, light/dark mode, motion effects, project sections, education, certifications, and contact links.
@@ -25,3 +26,4 @@ Main portfolio content is in `components/Portfolio.jsx`.
 
 - `public/vihanga-amandi.png`
 - `public/Vihanga-Amandi-Resume.pdf`
+
