@@ -15,7 +15,7 @@ import {
 
 import portfolioStyles from "../../styles/Portfolio.module.scss";
 import styles from "./projects.module.scss";
-
+const BASE_PATH = "/vihanga-portfolio";
 const nav = [
   { label: "Home", href: "/#home" },
   { label: "About", href: "/about" },
@@ -32,7 +32,7 @@ const projects = [
     title: "AI Driven Microfinance Loan Risk Prediction",
     text: "Developed a dashboard using Spring Boot and MongoDB, implemented CRUD operations, and integrated REST APIs for real time data visualization.",
     stack: ["Spring Boot", "MongoDB", "REST API", "AI/ML"],
-    image: "/projects/microfinance.png",
+     image: `${BASE_PATH}/projects/microfinance.png`,
   },
 
   {
@@ -41,7 +41,7 @@ const projects = [
     title: "School Management System",
     text: "Full Stack School Management System — a web based university project designed to manage student enrollments, attendance tracking, and grading through a centralized administrative dashboard.",
     stack: ["Full Stack", "Web Application", "Role-Based Auth"],
-    image: "/projects/school-management.png",
+      image: `${BASE_PATH}/projects/school-management.png`,
   },
 
   {
@@ -50,7 +50,7 @@ const projects = [
     title: "Fitness Tracker",
     text: "Full stack fitness tracking app featuring workout, nutrition, goal, and progress tracking with gamified XP, levels and interactive dashboards.",
     stack: ["MERN", "React Native", "MongoDB", "Postman"],
-    image: "/projects/fitness-tracker.png",
+    image: `${BASE_PATH}/projects/fitness-tracker.png`,
   },
 
   {
@@ -59,7 +59,7 @@ const projects = [
     title: "Customer Shopping Behavior Analysis",
     text: "Analyzed customer shopping behavior using Python, SQL and PostgreSQL to identify purchasing patterns and customer segments.",
     stack: ["Python", "SQL", "PostgreSQL", "Power BI"],
-    image: "/projects/shopping-analysis.png",
+    image: `${BASE_PATH}/projects/shopping-analysis.png`,
   },
 ];
 
